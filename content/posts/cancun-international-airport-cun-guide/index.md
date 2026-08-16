@@ -12,7 +12,6 @@ tags:
   - "Travel"
 categories:
   - "Airport Guide"
-showTableOfContents: true
 ---
 
 Photo by [Eugenio Felix](https://www.pexels.com/@eugeniofr) on [Pexels](https://www.pexels.com)
@@ -126,5 +125,3 @@ From **$14**
 <a href="https://tours.techpawz.com/posts/best-tours-cancun/" style="display:inline-flex;align-items:center;gap:6px;padding:8px 14px;background:#f0f7ff;border:1px solid #d0e3ff;border-radius:8px;text-decoration:none;color:#1a56db;font-size:14px;margin:4px">🎯 best tours in Cancun</a>
 </div>
 </div>
-
-

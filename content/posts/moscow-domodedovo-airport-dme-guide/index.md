@@ -12,7 +12,6 @@ tags:
   - "Travel"
 categories:
   - "Airport Guide"
-showTableOfContents: true
 ---
 
 Photo by [Van Mailian](https://www.pexels.com/@van-mailian-2150452657) on [Pexels](https://www.pexels.com)
@@ -108,5 +107,3 @@ Lastly, keep an eye on your flight status for any updates or changes, as this wi
 <a href="https://visafree.techpawz.com/posts/russia-visa-free/" style="display:inline-flex;align-items:center;gap:6px;padding:8px 14px;background:#f0f7ff;border:1px solid #d0e3ff;border-radius:8px;text-decoration:none;color:#1a56db;font-size:14px;margin:4px">🛂 Russia visa requirements</a>
 </div>
 </div>
-
-

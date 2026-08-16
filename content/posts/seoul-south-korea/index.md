@@ -12,7 +12,6 @@ tags:
   - "travel guide"
 categories:
   - "Travel Guide"
-showTableOfContents: true
 ---
 
 Photo by [Aleksandar Pasaric](https://www.pexels.com/@apasaric) on [Pexels](https://www.pexels.com)

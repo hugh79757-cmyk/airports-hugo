@@ -12,7 +12,6 @@ tags:
   - "Travel"
 categories:
   - "Airport Guide"
-showTableOfContents: true
 ---
 
 Photo by [Siyuan Zhao](https://www.pexels.com/@eeeat) on [Pexels](https://www.pexels.com)
@@ -138,5 +137,3 @@ From **$10**
 <a href="https://michelin.techpawz.com/posts/michelin-restaurants-abu-dhabi/" style="display:inline-flex;align-items:center;gap:6px;padding:8px 14px;background:#f0f7ff;border:1px solid #d0e3ff;border-radius:8px;text-decoration:none;color:#1a56db;font-size:14px;margin:4px">🍽️ Michelin restaurants in Abu Dhabi</a>
 </div>
 </div>
-
-

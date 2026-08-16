@@ -12,7 +12,6 @@ tags:
   - "Travel"
 categories:
   - "Airport Guide"
-showTableOfContents: true
 ---
 
 Photo by [SOO CHUL PARK](https://www.pexels.com/@voltfather) on [Pexels](https://www.pexels.com)
@@ -140,5 +139,3 @@ From **$207**
 <a href="https://daytrips.techpawz.com/posts/seoul-day-trips/" style="display:inline-flex;align-items:center;gap:6px;padding:8px 14px;background:#f0f7ff;border:1px solid #d0e3ff;border-radius:8px;text-decoration:none;color:#1a56db;font-size:14px;margin:4px">🚌 daytrips in South Korea</a>
 </div>
 </div>
-
-

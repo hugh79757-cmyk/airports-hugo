@@ -12,7 +12,6 @@ tags:
   - "Travel"
 categories:
   - "Airport Guide"
-showTableOfContents: true
 ---
 
 Photo by [Kelly](https://www.pexels.com/@kelly) on [Pexels](https://www.pexels.com)
@@ -139,5 +138,3 @@ From **$56**
 <a href="https://esim.techpawz.com/posts/esim-serbia/" style="display:inline-flex;align-items:center;gap:6px;padding:8px 14px;background:#f0f7ff;border:1px solid #d0e3ff;border-radius:8px;text-decoration:none;color:#1a56db;font-size:14px;margin:4px">📱 Serbia eSIM plans</a>
 </div>
 </div>
-
-

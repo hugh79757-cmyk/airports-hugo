@@ -12,7 +12,6 @@ tags:
   - "travel guide"
 categories:
   - "Travel Guide"
-showTableOfContents: true
 ---
 
 Photo by [Haberdoedas Photography](https://www.pexels.com/@haberdoedas) on [Pexels](https://www.pexels.com)

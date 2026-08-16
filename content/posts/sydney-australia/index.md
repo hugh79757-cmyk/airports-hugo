@@ -12,7 +12,6 @@ tags:
   - "travel guide"
 categories:
   - "Travel Guide"
-showTableOfContents: true
 ---
 
 Photo by [Horace Young](https://www.pexels.com/@horace-young-1063288334) on [Pexels](https://www.pexels.com)

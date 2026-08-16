@@ -12,7 +12,6 @@ tags:
   - "Travel"
 categories:
   - "Airport Guide"
-showTableOfContents: true
 ---
 
 Photo by [Talha Resitoglu](https://www.pexels.com/@talharesitoglu) on [Pexels](https://www.pexels.com)
@@ -144,5 +143,3 @@ From **$5**
 <a href="https://esim.techpawz.com/posts/esim-australia/" style="display:inline-flex;align-items:center;gap:6px;padding:8px 14px;background:#f0f7ff;border:1px solid #d0e3ff;border-radius:8px;text-decoration:none;color:#1a56db;font-size:14px;margin:4px">📱 Australia eSIM plans</a>
 </div>
 </div>
-
-

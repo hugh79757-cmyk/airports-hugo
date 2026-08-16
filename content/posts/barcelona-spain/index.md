@@ -12,7 +12,6 @@ tags:
   - "travel guide"
 categories:
   - "Travel Guide"
-showTableOfContents: true
 ---
 
 Photo by [Walter Cunha](https://www.pexels.com/@walter-cunha-2158705182) on [Pexels](https://www.pexels.com)

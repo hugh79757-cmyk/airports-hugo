@@ -12,7 +12,6 @@ tags:
   - "travel guide"
 categories:
   - "Travel Guide"
-showTableOfContents: true
 ---
 
 Photo by [Wyatt Simpson](https://unsplash.com/@wyattsimpson98) on [Unsplash](https://unsplash.com)

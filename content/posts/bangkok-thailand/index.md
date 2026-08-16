@@ -12,7 +12,6 @@ tags:
   - "travel guide"
 categories:
   - "Travel Guide"
-showTableOfContents: true
 ---
 
 Photo by [Optical Chemist](https://www.pexels.com/@optical-chemist-340351297) on [Pexels](https://www.pexels.com)

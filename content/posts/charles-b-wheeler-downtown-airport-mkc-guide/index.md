@@ -12,7 +12,6 @@ tags:
   - "Travel"
 categories:
   - "Airport Guide"
-showTableOfContents: true
 ---
 
 Photo by [Matthew Chirinos](https://www.pexels.com/@matthew-chirinos-676470663) on [Pexels](https://www.pexels.com)
@@ -121,5 +120,3 @@ From **$4**
 <a href="https://adventure.techpawz.com/posts/broward-county-adventure/" style="display:inline-flex;align-items:center;gap:6px;padding:8px 14px;background:#f0f7ff;border:1px solid #d0e3ff;border-radius:8px;text-decoration:none;color:#1a56db;font-size:14px;margin:4px">🧗 adventure in United States</a>
 </div>
 </div>
-
-

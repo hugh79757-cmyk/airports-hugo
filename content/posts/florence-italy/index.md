@@ -12,7 +12,6 @@ tags:
   - "travel guide"
 categories:
   - "Travel Guide"
-showTableOfContents: true
 ---
 
 Photo by [Claudia  Solano](https://www.pexels.com/@imagenesclau) on [Pexels](https://www.pexels.com)

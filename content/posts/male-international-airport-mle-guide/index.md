@@ -10,7 +10,6 @@ tags:
   - "Travel"
 categories:
   - "Airport Guide"
-showTableOfContents: true
 ---
 
 ## Male International Airport (MLE) Overview
@@ -99,5 +98,3 @@ From **$40**
 <a href="https://visafree.techpawz.com/posts/maldives-visa-free/" style="display:inline-flex;align-items:center;gap:6px;padding:8px 14px;background:#f0f7ff;border:1px solid #d0e3ff;border-radius:8px;text-decoration:none;color:#1a56db;font-size:14px;margin:4px">🛂 Maldives visa requirements</a>
 </div>
 </div>
-
-

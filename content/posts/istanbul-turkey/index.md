@@ -12,7 +12,6 @@ tags:
   - "travel guide"
 categories:
   - "Travel Guide"
-showTableOfContents: true
 ---
 
 Photo by [Abdurahman Yarichev](https://www.pexels.com/@rasul70) on [Pexels](https://www.pexels.com)

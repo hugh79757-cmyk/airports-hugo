@@ -12,7 +12,6 @@ tags:
   - "travel guide"
 categories:
   - "Travel Guide"
-showTableOfContents: true
 ---
 
 Photo by [Nadiia Astakhova](https://www.pexels.com/@nadiia-astakhova-3130737) on [Pexels](https://www.pexels.com)
