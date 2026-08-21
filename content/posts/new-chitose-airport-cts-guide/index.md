@@ -4,6 +4,7 @@ slug: 'new-chitose-airport-cts-guide'
 date: '2026-04-19T14:47:38+09:00'
 draft: false
 featureimage: "https://pub-2f5c7af1c303419a933069212bc25874.r2.dev/etap/new-chitose-airport-cts-guide/cover.jpg"
+noindex: true
 ---
 
 ## New Chitose Airport (CTS) Overview

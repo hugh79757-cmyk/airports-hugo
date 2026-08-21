@@ -4,6 +4,7 @@ slug: 'bruges-belgium-3'
 date: '2026-04-04T20:41:58+07:00'
 draft: false
 featureimage: "https://pub-2f5c7af1c303419a933069212bc25874.r2.dev/etap/bruges-belgium-3/cover.jpg"
+noindex: true
 ---
 
 ## Why Visit Bruges?

@@ -12,6 +12,7 @@ tags:
   - "travel guide"
 categories:
   - "Travel Guide"
+noindex: true
 ---
 
 Photo by [Quang Nguyen Vinh](https://www.pexels.com/@quang-nguyen-vinh-222549) on [Pexels](https://www.pexels.com)

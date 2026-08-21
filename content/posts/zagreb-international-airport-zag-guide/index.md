@@ -12,6 +12,7 @@ tags:
   - "Travel"
 categories:
   - "Airport Guide"
+noindex: true
 ---
 
 Photo by [Vladimir Srajber](https://www.pexels.com/@vladimirsrajber) on [Pexels](https://www.pexels.com)

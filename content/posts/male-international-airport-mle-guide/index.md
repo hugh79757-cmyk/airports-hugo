@@ -10,6 +10,7 @@ tags:
   - "Travel"
 categories:
   - "Airport Guide"
+noindex: true
 ---
 
 ## Male International Airport (MLE) Overview

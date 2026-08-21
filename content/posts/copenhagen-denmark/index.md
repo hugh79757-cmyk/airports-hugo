@@ -4,6 +4,7 @@ slug: 'copenhagen-denmark'
 date: '2026-04-02T16:58:13+07:00'
 draft: false
 featureimage: "https://pub-2f5c7af1c303419a933069212bc25874.r2.dev/etap/copenhagen-denmark/cover.jpg"
+noindex: true
 ---
 
 ## Why Visit Copenhagen?

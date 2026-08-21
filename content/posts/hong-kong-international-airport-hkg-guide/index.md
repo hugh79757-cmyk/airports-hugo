@@ -4,6 +4,7 @@ slug: 'hong-kong-international-airport-hkg-guide'
 date: '2026-04-15T08:16:17+09:00'
 draft: false
 featureimage: "https://pub-2f5c7af1c303419a933069212bc25874.r2.dev/etap/hong-kong-international-airport-hkg-guide/cover.jpg"
+noindex: true
 ---
 
 ## [Hong Kong](https://visafree.techpawz.com/posts/hong-kong-visa-free/) International Airport (HKG) Overview

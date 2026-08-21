@@ -4,6 +4,7 @@ slug: 'punta-chivato-pcv-guide'
 date: '2026-04-06T09:44:22+09:00'
 draft: false
 featureimage: "https://pub-2f5c7af1c303419a933069212bc25874.r2.dev/etap/punta-chivato-pcv-guide/cover.jpg"
+noindex: true
 ---
 
 ## Punta Chivato (PCV) Overview

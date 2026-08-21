@@ -12,6 +12,7 @@ tags:
   - "travel guide"
 categories:
   - "Travel Guide"
+noindex: true
 ---
 
 Photo by [Ekam Juneja](https://www.pexels.com/@ekam-juneja-61080223) on [Pexels](https://www.pexels.com)

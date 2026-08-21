@@ -4,6 +4,7 @@ slug: 'zurich-airport-zrh-guide'
 date: '2026-04-21T19:11:08+09:00'
 draft: false
 featureimage: "https://pub-2f5c7af1c303419a933069212bc25874.r2.dev/etap/zurich-airport-zrh-guide/cover.jpg"
+noindex: true
 ---
 
 ## [Zurich](https://tour.techpawz.com/posts/zurich-travel-guide/) Airport (ZRH) Overview

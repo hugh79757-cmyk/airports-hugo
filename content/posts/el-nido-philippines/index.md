@@ -4,6 +4,7 @@ slug: 'el-nido-philippines'
 date: '2026-04-05T16:40:57+07:00'
 draft: false
 featureimage: "https://pub-2f5c7af1c303419a933069212bc25874.r2.dev/etap/el-nido-philippines/cover.jpg"
+noindex: true
 ---
 
 ## Why Visit El Nido?

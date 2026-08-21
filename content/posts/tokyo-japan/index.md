@@ -12,6 +12,7 @@ tags:
   - "travel guide"
 categories:
   - "Travel Guide"
+noindex: true
 ---
 
 Photo by [rojan gurung](https://www.pexels.com/@rojan-gurung-42711330) on [Pexels](https://www.pexels.com)

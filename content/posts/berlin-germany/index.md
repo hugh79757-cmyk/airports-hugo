@@ -12,6 +12,7 @@ tags:
   - "travel guide"
 categories:
   - "Travel Guide"
+noindex: true
 ---
 
 Photo by [Emre Ozyemisci](https://www.pexels.com/@emre-ozyemisci-2152378704) on [Pexels](https://www.pexels.com)

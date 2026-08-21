@@ -4,6 +4,7 @@ slug: 'ninoy-aquino-international-airport-mnl-guide'
 date: '2026-04-11T12:44:51+09:00'
 draft: false
 featureimage: "https://pub-2f5c7af1c303419a933069212bc25874.r2.dev/etap/ninoy-aquino-international-airport-mnl-guide/cover.jpg"
+noindex: true
 ---
 
 ## Ninoy Aquino International Airport (MNL) Overview

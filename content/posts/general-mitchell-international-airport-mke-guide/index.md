@@ -12,6 +12,7 @@ tags:
   - "airport guide"
 categories:
   - "Airport Guide"
+noindex: true
 ---
 Photo by [Charles Parker](https://www.pexels.com/@charles-parker) on [Pexels](https://www.pexels.com)
 

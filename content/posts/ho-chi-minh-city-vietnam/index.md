@@ -4,6 +4,7 @@ slug: 'ho-chi-minh-city-vietnam'
 date: '2026-04-03T07:39:12+07:00'
 draft: false
 featureimage: "https://pub-2f5c7af1c303419a933069212bc25874.r2.dev/etap/ho-chi-minh-city-vietnam/cover.jpg"
+noindex: true
 ---
 
 ## Why Visit Ho Chi Minh City?

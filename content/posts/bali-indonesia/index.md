@@ -12,6 +12,7 @@ tags:
   - "travel guide"
 categories:
   - "Travel Guide"
+noindex: true
 ---
 
 Photo by [Darren Lawrence](https://unsplash.com/@wild_away) on [Unsplash](https://unsplash.com)

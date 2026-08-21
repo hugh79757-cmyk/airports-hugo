@@ -12,6 +12,7 @@ tags:
   - "Travel"
 categories:
   - "Airport Guide"
+noindex: true
 ---
 
 Photo by [Mario Spencer](https://www.pexels.com/@spencphoto) on [Pexels](https://www.pexels.com)

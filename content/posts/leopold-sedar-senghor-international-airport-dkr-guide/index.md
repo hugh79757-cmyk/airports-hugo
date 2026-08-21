@@ -12,6 +12,7 @@ tags:
   - "Travel"
 categories:
   - "Airport Guide"
+noindex: true
 ---
 
 Photo by [Felipe Esono Nguema](https://www.pexels.com/@felipe-esono-nguema-2149130540) on [Pexels](https://www.pexels.com)

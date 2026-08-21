@@ -12,6 +12,7 @@ tags:
   - "Travel"
 categories:
   - "Airport Guide"
+noindex: true
 ---
 
 Photo by [SOO CHUL PARK](https://www.pexels.com/@voltfather) on [Pexels](https://www.pexels.com)

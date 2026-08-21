@@ -12,6 +12,7 @@ tags:
   - "travel guide"
 categories:
   - "Travel Guide"
+noindex: true
 ---
 
 Photo by [Nick  Gorniok](https://www.pexels.com/@nick-gorniok-495871763) on [Pexels](https://www.pexels.com)

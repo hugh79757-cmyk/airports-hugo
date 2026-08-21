@@ -4,6 +4,7 @@ slug: 'istanbul-new-airport-ist-guide'
 date: '2026-04-07T15:43:57+09:00'
 draft: false
 featureimage: "https://pub-2f5c7af1c303419a933069212bc25874.r2.dev/etap/istanbul-new-airport-ist-guide/cover.jpg"
+noindex: true
 ---
 
 ## Istanbul New Airport (IST) Overview

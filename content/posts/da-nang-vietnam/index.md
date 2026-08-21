@@ -4,6 +4,7 @@ slug: 'da-nang-vietnam'
 date: '2026-04-04T19:58:14+07:00'
 draft: false
 featureimage: "https://pub-2f5c7af1c303419a933069212bc25874.r2.dev/etap/da-nang-vietnam/cover.jpg"
+noindex: true
 ---
 
 ## Why Visit Da Nang?

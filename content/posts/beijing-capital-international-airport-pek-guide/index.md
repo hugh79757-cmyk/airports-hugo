@@ -4,6 +4,7 @@ slug: 'beijing-capital-international-airport-pek-guide'
 date: '2026-04-09T12:40:27+09:00'
 draft: false
 featureimage: "https://pub-2f5c7af1c303419a933069212bc25874.r2.dev/etap/beijing-capital-international-airport-pek-guide/cover.jpg"
+noindex: true
 ---
 
 ## [Beijing](https://tour.techpawz.com/posts/beijing-travel-guide/) Capital International Airport (PEK) Overview

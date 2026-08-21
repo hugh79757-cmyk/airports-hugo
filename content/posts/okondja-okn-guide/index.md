@@ -4,6 +4,7 @@ slug: 'okondja-okn-guide'
 date: '2026-04-06T09:43:32+09:00'
 draft: false
 featureimage: "https://pub-2f5c7af1c303419a933069212bc25874.r2.dev/etap/okondja-okn-guide/cover.jpg"
+noindex: true
 ---
 
 ## Okondja (OKN) Overview

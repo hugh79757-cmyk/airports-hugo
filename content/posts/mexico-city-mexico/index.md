@@ -4,6 +4,7 @@ slug: 'mexico-city-mexico'
 date: '2026-04-01T20:31:57+07:00'
 draft: false
 featureimage: "https://pub-2f5c7af1c303419a933069212bc25874.r2.dev/etap/mexico-city-mexico/cover.jpg"
+noindex: true
 ---
 
 ## Why Visit [Mexico](https://daytrips.techpawz.com/posts/quintana-roo-day-trips/) City?

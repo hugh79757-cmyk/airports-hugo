@@ -4,6 +4,7 @@ slug: 'siem-reap-cambodia'
 date: '2026-04-02T10:31:23+07:00'
 draft: false
 featureimage: "https://pub-2f5c7af1c303419a933069212bc25874.r2.dev/etap/siem-reap-cambodia/cover.jpg"
+noindex: true
 ---
 
 ## Why Visit [Siem Reap](https://tours.techpawz.com/posts/best-tours-siem-reap/)?

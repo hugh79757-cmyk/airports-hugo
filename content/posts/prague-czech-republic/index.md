@@ -12,6 +12,7 @@ tags:
   - "travel guide"
 categories:
   - "Travel Guide"
+noindex: true
 ---
 
 Photo by [Andrew V](https://unsplash.com/@echoez) on [Unsplash](https://unsplash.com)

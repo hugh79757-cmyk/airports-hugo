@@ -12,6 +12,7 @@ tags:
   - "Travel"
 categories:
   - "Airport Guide"
+noindex: true
 ---
 
 Photo by [Daniel Ridgeway](https://www.pexels.com/@daniel-ridgeway-531830419) on [Pexels](https://www.pexels.com)

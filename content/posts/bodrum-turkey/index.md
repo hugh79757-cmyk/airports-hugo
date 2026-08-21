@@ -4,6 +4,7 @@ slug: 'bodrum-turkey'
 date: '2026-04-04T20:20:16+07:00'
 draft: false
 featureimage: "https://pub-2f5c7af1c303419a933069212bc25874.r2.dev/etap/bodrum-turkey/cover.jpg"
+noindex: true
 ---
 
 ## Why Visit Bodrum?

@@ -4,6 +4,7 @@ slug: 'edinburgh-uk'
 date: '2026-04-04T18:30:49+07:00'
 draft: false
 featureimage: "https://pub-2f5c7af1c303419a933069212bc25874.r2.dev/etap/edinburgh-uk/cover.jpg"
+noindex: true
 ---
 
 ## Why Visit [Edinburgh](https://trains.techpawz.com/posts/edinburgh-to-london/)?

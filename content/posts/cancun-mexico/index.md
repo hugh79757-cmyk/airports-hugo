@@ -4,6 +4,7 @@ slug: 'cancun-mexico'
 date: '2026-04-02T07:41:30+07:00'
 draft: false
 featureimage: "https://pub-2f5c7af1c303419a933069212bc25874.r2.dev/etap/cancun-mexico/cover.jpg"
+noindex: true
 ---
 
 ## Why Visit Cancun?

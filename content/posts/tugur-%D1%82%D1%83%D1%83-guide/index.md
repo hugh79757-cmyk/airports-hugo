@@ -4,6 +4,7 @@ slug: 'tugur-%D1%82%D1%83%D1%83-guide'
 date: '2026-04-06T09:42:52+09:00'
 draft: false
 featureimage: "https://pub-2f5c7af1c303419a933069212bc25874.r2.dev/etap/tugur-%D1%82%D1%83%D1%83-guide/body_2.jpg"
+noindex: true
 ---
 
 ## Tugur (ТУУ) Overview

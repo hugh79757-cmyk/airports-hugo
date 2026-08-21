@@ -4,6 +4,7 @@ slug: 'phuket-international-airport-hkt-guide'
 date: '2026-04-06T12:40:22+09:00'
 draft: false
 featureimage: "https://pub-2f5c7af1c303419a933069212bc25874.r2.dev/etap/phuket-international-airport-hkt-guide/cover.jpg"
+noindex: true
 ---
 
 ## Phuket International Airport (HKT) Overview

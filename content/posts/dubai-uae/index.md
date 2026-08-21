@@ -12,6 +12,7 @@ tags:
   - "travel guide"
 categories:
   - "Travel Guide"
+noindex: true
 ---
 
 Photo by [Magda Ehlers](https://www.pexels.com/@magda-ehlers-pexels) on [Pexels](https://www.pexels.com)

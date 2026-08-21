@@ -4,6 +4,7 @@ slug: 'medellin-colombia'
 date: '2026-04-02T20:34:45+07:00'
 draft: false
 featureimage: "https://pub-2f5c7af1c303419a933069212bc25874.r2.dev/etap/medellin-colombia/cover.jpg"
+noindex: true
 ---
 
 ## Why Visit Medellin?

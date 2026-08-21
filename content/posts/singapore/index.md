@@ -12,6 +12,7 @@ tags:
   - "travel guide"
 categories:
   - "Travel Guide"
+noindex: true
 ---
 
 Photo by [D J](https://www.pexels.com/@trulysoutheastasia) on [Pexels](https://www.pexels.com)

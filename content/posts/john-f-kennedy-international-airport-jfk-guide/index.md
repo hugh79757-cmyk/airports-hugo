@@ -12,6 +12,7 @@ tags:
   - "Travel"
 categories:
   - "Airport Guide"
+noindex: true
 ---
 
 Photo by [Andres Figueroa](https://www.pexels.com/@andres-figueroa-3326883) on [Pexels](https://www.pexels.com)

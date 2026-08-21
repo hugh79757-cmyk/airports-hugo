@@ -4,6 +4,7 @@ slug: 'cinque-terre-italy'
 date: '2026-04-03T13:32:54+07:00'
 draft: false
 featureimage: "https://pub-2f5c7af1c303419a933069212bc25874.r2.dev/etap/cinque-terre-italy/cover.jpg"
+noindex: true
 ---
 
 ## Why Visit Cinque Terre?

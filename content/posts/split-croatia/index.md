@@ -4,6 +4,7 @@ slug: 'split-croatia'
 date: '2026-04-03T10:34:26+07:00'
 draft: false
 featureimage: "https://pub-2f5c7af1c303419a933069212bc25874.r2.dev/etap/split-croatia/cover.jpg"
+noindex: true
 ---
 
 ## Why Visit [Split](https://ferry.techpawz.com/posts/hvar-to-split-ferry/)?

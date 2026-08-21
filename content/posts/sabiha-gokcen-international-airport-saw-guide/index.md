@@ -4,6 +4,7 @@ slug: 'sabiha-gokcen-international-airport-saw-guide'
 date: '2026-04-07T12:40:30+09:00'
 draft: false
 featureimage: "https://pub-2f5c7af1c303419a933069212bc25874.r2.dev/etap/sabiha-gokcen-international-airport-saw-guide/cover.jpg"
+noindex: true
 ---
 
 ## Sabiha Gokcen International Airport (SAW) Overview

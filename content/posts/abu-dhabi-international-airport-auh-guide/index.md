@@ -12,6 +12,7 @@ tags:
   - "Travel"
 categories:
   - "Airport Guide"
+noindex: true
 ---
 
 Photo by [Siyuan Zhao](https://www.pexels.com/@eeeat) on [Pexels](https://www.pexels.com)

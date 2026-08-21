@@ -4,6 +4,7 @@ slug: 'luang-prabang-laos'
 date: '2026-04-03T07:32:25+07:00'
 draft: false
 featureimage: "https://pub-2f5c7af1c303419a933069212bc25874.r2.dev/etap/luang-prabang-laos/cover.jpg"
+noindex: true
 ---
 
 ## Why Visit Luang Prabang?

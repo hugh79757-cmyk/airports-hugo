@@ -12,6 +12,7 @@ tags:
   - "Travel"
 categories:
   - "Airport Guide"
+noindex: true
 ---
 
 Photo by [Matthew Chirinos](https://www.pexels.com/@matthew-chirinos-676470663) on [Pexels](https://www.pexels.com)

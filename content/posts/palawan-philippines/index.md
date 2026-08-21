@@ -4,6 +4,7 @@ slug: 'palawan-philippines'
 date: '2026-04-03T20:31:39+07:00'
 draft: false
 featureimage: "https://pub-2f5c7af1c303419a933069212bc25874.r2.dev/etap/palawan-philippines/cover.jpg"
+noindex: true
 ---
 
 ## Why Visit Palawan?

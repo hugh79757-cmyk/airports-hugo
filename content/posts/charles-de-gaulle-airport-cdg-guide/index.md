@@ -4,6 +4,7 @@ slug: 'charles-de-gaulle-airport-cdg-guide'
 date: '2026-04-11T12:40:43+09:00'
 draft: false
 featureimage: "https://pub-2f5c7af1c303419a933069212bc25874.r2.dev/etap/charles-de-gaulle-airport-cdg-guide/cover.jpg"
+noindex: true
 ---
 
 ## Charles de Gaulle Airport (CDG) Overview

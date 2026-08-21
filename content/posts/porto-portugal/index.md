@@ -4,6 +4,7 @@ slug: 'porto-portugal'
 date: '2026-04-03T07:49:04+07:00'
 draft: false
 featureimage: "https://pub-2f5c7af1c303419a933069212bc25874.r2.dev/etap/porto-portugal/cover.jpg"
+noindex: true
 ---
 
 ## Why Visit [Porto](https://tours.techpawz.com/posts/best-tours-porto/)?

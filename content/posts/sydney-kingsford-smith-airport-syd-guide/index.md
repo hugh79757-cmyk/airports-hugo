@@ -12,6 +12,7 @@ tags:
   - "Travel"
 categories:
   - "Airport Guide"
+noindex: true
 ---
 
 Photo by [Talha Resitoglu](https://www.pexels.com/@talharesitoglu) on [Pexels](https://www.pexels.com)

@@ -12,6 +12,7 @@ tags:
   - "travel guide"
 categories:
   - "Travel Guide"
+noindex: true
 ---
 
 Photo by [Sergey Pesterev](https://www.pexels.com/@sergey-pesterev-69811391) on [Pexels](https://www.pexels.com)

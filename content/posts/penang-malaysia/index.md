@@ -4,6 +4,7 @@ slug: 'penang-malaysia'
 date: '2026-04-04T07:34:39+07:00'
 draft: false
 featureimage: "https://pub-2f5c7af1c303419a933069212bc25874.r2.dev/etap/penang-malaysia/cover.jpg"
+noindex: true
 ---
 
 ## Why Visit Penang?

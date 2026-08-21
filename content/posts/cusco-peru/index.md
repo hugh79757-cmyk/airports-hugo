@@ -4,6 +4,7 @@ slug: 'cusco-peru'
 date: '2026-04-04T18:40:00+07:00'
 draft: false
 featureimage: "https://pub-2f5c7af1c303419a933069212bc25874.r2.dev/etap/cusco-peru/cover.jpg"
+noindex: true
 ---
 
 ## Why Visit [Cusco](https://daytrips.techpawz.com/posts/cusco-day-trips/)?

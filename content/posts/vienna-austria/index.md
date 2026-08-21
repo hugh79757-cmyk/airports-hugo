@@ -12,6 +12,7 @@ tags:
   - "travel guide"
 categories:
   - "Travel Guide"
+noindex: true
 ---
 
 Photo by [thorl5](https://www.pexels.com/@thorl5-2154653228) on [Pexels](https://www.pexels.com)

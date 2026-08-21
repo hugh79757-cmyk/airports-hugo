@@ -12,6 +12,7 @@ tags:
   - "Travel"
 categories:
   - "Airport Guide"
+noindex: true
 ---
 
 Photo by [Eugenio Felix](https://www.pexels.com/@eugeniofr) on [Pexels](https://www.pexels.com)

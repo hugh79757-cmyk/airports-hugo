@@ -4,6 +4,7 @@ slug: 'miami-international-airport-mia-guide'
 date: '2026-04-09T12:45:07+09:00'
 draft: false
 featureimage: "https://pub-2f5c7af1c303419a933069212bc25874.r2.dev/etap/miami-international-airport-mia-guide/cover.jpg"
+noindex: true
 ---
 
 ## Miami International Airport (MIA) Overview

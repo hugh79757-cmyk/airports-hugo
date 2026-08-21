@@ -4,6 +4,7 @@ slug: 'budapest-hungary'
 date: '2026-04-01T20:33:08+07:00'
 draft: false
 featureimage: "https://pub-2f5c7af1c303419a933069212bc25874.r2.dev/etap/budapest-hungary/cover.jpg"
+noindex: true
 ---
 
 ## Why Visit [Budapest](https://trains.techpawz.com/posts/vienna-to-budapest/)?
