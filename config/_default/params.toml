@@ -42,3 +42,6 @@ autoSwitchAppearance = false
   showBreadcrumbs = true
   showTableOfContents = false
   showRelatedContent = false
+
+[params]
+  ga4_measurement_id = "G-DW3NCW5KNH"
