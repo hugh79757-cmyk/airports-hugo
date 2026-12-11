@@ -1,0 +1,22 @@
+# Airports Guide SEO/GEO 정보
+# 사이트: https://airports.techpawz.com/
+
+## Site topic
+Terminal maps, transport options, lounges, layover tips, and nearby hotels for airports worldwide.
+Guides, comparisons, and practical travel information.
+
+## Main paths
+- / : Home (latest posts)
+- /posts/ : All posts
+- /posts/<slug>/ : Individual guide
+- /categories/ : Posts by category
+- /tags/ : Posts by tag
+
+## Sitemap
+- /sitemap.xml : All post URLs and modification dates
+- /index.xml : RSS feed
+
+## SEO/GEO metadata
+- Home: WebSite + Organization JSON-LD, meta description, og:image fallback
+- Posts: Article + BreadcrumbList JSON-LD (title/description/datePublished/dateModified/permalink)
+- Default image: /og-default.jpg
